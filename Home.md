@@ -1,4 +1,3 @@
-
 ## 框架入口
 Gameframework框架入口脚本 GameEntry.cs，代码如下：
 ```
@@ -21,3 +20,4 @@ public partial class GameEntry : MonoBehaviour
 2. 初始化自定义组件，各自业务相关逻辑
 
 18大组件中有一个流程组件 ProcedureComponent，该组件用于绑定启动流程。如下图：
+![图片](https://github.com/xujinping/Test/blob/master/Lark20201015-093543.png)
